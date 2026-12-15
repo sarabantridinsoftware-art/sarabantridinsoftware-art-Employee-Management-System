@@ -1,0 +1,2 @@
+Permanent|1234|ram|IT|25000.0|1200.0|200.0
+Permanent|8888|elina|itil|23000.0|1200.0|1800.0
